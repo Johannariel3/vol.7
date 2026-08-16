@@ -584,11 +584,27 @@ body::before {
     padding-bottom: 130px;
   }
 
-  .long-slide {
+  /* =========================================================
+   SLIDE 5 — TEXT PANJANG
+   ========================================================= */
+
+  .slide:nth-of-type(5) {
     justify-content: flex-start;
-    padding-top: 18vh;
+    padding-top: 13rem;
+    padding-bottom: 10rem;
+  }
+
+  
+  .slide:nth-of-type(5) .deco-line {
+    margin-bottom: 2rem;
+  }
+
+
+  .slide:nth-of-type(5) .prose {
+    max-width: 42rem;
   }
   
+
   .slide-num {
     top: 6vh;
     left: 7vw;
