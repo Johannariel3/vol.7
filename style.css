@@ -584,7 +584,11 @@ body::before {
     padding-bottom: 130px;
   }
 
-
+  .long-slide {
+    justify-content: flex-start;
+    padding-top: 18vh;
+  }
+  
   .slide-num {
     top: 6vh;
     left: 7vw;
